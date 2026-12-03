@@ -93,14 +93,14 @@ Windows 上有个坑值得说：控制台程序（node、python 起的服务）�
 ## 安装
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOU/whoport/main/whoport.py -o ~/.local/bin/whoport
+curl -fsSL https://raw.githubusercontent.com/jiang114514s/whoport/main/whoport.py -o ~/.local/bin/whoport
 chmod +x ~/.local/bin/whoport
 ```
 
 Windows：
 
 ```powershell
-curl.exe -fsSL https://raw.githubusercontent.com/YOU/whoport/main/whoport.py -o "$env:USERPROFILE\bin\whoport.py"
+curl.exe -fsSL https://raw.githubusercontent.com/jiang114514s/whoport/main/whoport.py -o "$env:USERPROFILE\bin\whoport.py"
 # 然后加一个 whoport.cmd 或在 PATH 里放别名
 ```
 
