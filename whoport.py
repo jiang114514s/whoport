@@ -115,7 +115,7 @@ def unix_sockets():
             i = line.find("users:((")
             nm = line[i + 9:].split(chr(34), 1)[0] if i >= 0 else ""
             rows.append({"proto": proto, "addr": addr or "*", "port": int(port),
-                         "pid": pid, "name": nm.group(1) if nm else ("(pid %d)" % pid if pid else "-"),
+                         "pid": pid, "name": nm if nm else ("(pid %d)" % pid if pid else "-"),
                          "cmd": "", "path": "", "ppid": None, "started": "", "user": ""})
     elif shutil.which("lsof"):
         rc, out, _ = run(["lsof", "-nP", "-iTCP", "-sTCP:LISTEN"])
